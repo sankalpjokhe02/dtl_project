@@ -11,6 +11,8 @@ public class MainGUI extends JFrame {
         JPanel topBar = new JPanel();
         topBar.add(new JLabel("Task Manager - Core"));
         add(topBar, BorderLayout.NORTH);
+
+        add(new TaskManagerPanel(), BorderLayout.CENTER);
     }
 
     public static void main(String[] args) {
